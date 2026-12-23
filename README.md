@@ -1,5 +1,7 @@
 # Hospital Appointment Simulator
 
+[![CI](https://github.com/Vinaykumar2113/smart-hospital-appointment-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Vinaykumar2113/smart-hospital-appointment-system/actions/workflows/ci.yml)
+
 A small web page that shows the booking rules of a hospital appointment system, and why simultaneous bookings need a lock.
 
 - A doctor cannot have overlapping appointments
